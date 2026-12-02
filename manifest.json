@@ -1,0 +1,22 @@
+{
+  "name": "Tama Keeper \u2014 Tamagotchi Collection",
+  "short_name": "Tama Keeper",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f0dc",
+  "theme_color": "#211d31",
+  "description": "A retro Tamagotchi collection tracker.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
